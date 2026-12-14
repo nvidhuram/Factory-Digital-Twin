@@ -8276,7 +8276,7 @@ MonoBehaviour:
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1920, y: 1080}
-  m_ScreenMatchMode: 0
+  m_ScreenMatchMode: 1
   m_MatchWidthOrHeight: 0.5
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
@@ -30487,7 +30487,6 @@ MonoBehaviour:
   click: {fileID: 8300000, guid: 82bf878f410ea2d4abe82d84fa3d3d9b, type: 3}
   hover: {fileID: 8300000, guid: f58d5f3d2c5447d4c8dc3883a1ac5fa3, type: 3}
   cameraMove: {fileID: 8300000, guid: 0e49911d41b348d41be00994a34e9b10, type: 3}
-  cctvSwitch: {fileID: 8300000, guid: 854346e1884981640a330cde0d5fea6e, type: 3}
 --- !u!1 &1567967715
 GameObject:
   m_ObjectHideFlags: 0

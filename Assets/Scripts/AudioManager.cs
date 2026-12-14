@@ -17,12 +17,10 @@ public class AudioManager : MonoBehaviour
     public AudioClip click;
     public AudioClip hover;
     public AudioClip cameraMove;   // smooth blend to a new view
-    public AudioClip cctvSwitch;   // the fade-cut between two CCTV cameras
 
     void Start() => music.Play();
 
     public void PlayClick() => sfx.PlayOneShot(click);
     public void PlayHover() => sfx.PlayOneShot(hover, 0.5f);
     public void PlayCameraMove() => sfx.PlayOneShot(cameraMove, 0.6f);
-    public void PlayCctvSwitch() => sfx.PlayOneShot(cctvSwitch, 0.7f);
 }

@@ -89,10 +89,7 @@ public class ViewManager : MonoBehaviour
     public void ShowCctv(CctvPoint cctv)
     {
         if (CurrentView == View.Cctv && cctv != CurrentTarget)   // same camera again: nothing to fade
-        {
-            audioManager.PlayCctvSwitch();
             fader.FadeThrough(() => { cutNextBlend = true; OpenCctv(cctv); });
-        }
         else
         {
             fader.Clear();
@@ -122,7 +119,7 @@ public class ViewManager : MonoBehaviour
     void SwitchCamera(GameObject newCamera)
     {
         if (activeCamera == newCamera) return;
-        // A smooth blend gets a soft whoosh. Not at start-up, and not for the CCTV cut (it has its own sound).
+        // A smooth blend gets a soft whoosh. Not at start-up, and not for the CCTV fade-cut (that one is silent).
         if (activeCamera != null && !cutNextBlend) audioManager.PlayCameraMove();
         if (activeCamera != null) activeCamera.SetActive(false);
         newCamera.SetActive(true);
