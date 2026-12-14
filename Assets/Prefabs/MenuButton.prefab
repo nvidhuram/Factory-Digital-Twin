@@ -636,6 +636,7 @@ GameObject:
   - component: {fileID: 2119967700773468175}
   - component: {fileID: 5202382731305136166}
   - component: {fileID: 6135496927866680877}
+  - component: {fileID: 3700497580265669936}
   m_Layer: 5
   m_Name: MenuButton
   m_TagString: Untagged
@@ -821,6 +822,18 @@ MonoBehaviour:
   view: 0
   target: {fileID: 0}
   navStyle: 0
+--- !u!114 &3700497580265669936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3224768819504003999}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 230dab21bc0e99d4fa30be43700685e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UISound
 --- !u!1 &7779420790090775731
 GameObject:
   m_ObjectHideFlags: 0

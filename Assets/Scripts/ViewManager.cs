@@ -29,6 +29,7 @@ public class ViewManager : MonoBehaviour
     public ZoneUI zoneUI;
     public CctvUI cctvUI;
     public ScreenFader fader;   // fade to black between two CCTV cameras
+    public AudioManager audioManager;
 
     bool cutNextBlend;          // true = the next camera change is a hard cut, not a blend
 
@@ -88,7 +89,10 @@ public class ViewManager : MonoBehaviour
     public void ShowCctv(CctvPoint cctv)
     {
         if (CurrentView == View.Cctv && cctv != CurrentTarget)   // same camera again: nothing to fade
+        {
+            audioManager.PlayCctvSwitch();
             fader.FadeThrough(() => { cutNextBlend = true; OpenCctv(cctv); });
+        }
         else
         {
             fader.Clear();
@@ -118,6 +122,8 @@ public class ViewManager : MonoBehaviour
     void SwitchCamera(GameObject newCamera)
     {
         if (activeCamera == newCamera) return;
+        // A smooth blend gets a soft whoosh. Not at start-up, and not for the CCTV cut (it has its own sound).
+        if (activeCamera != null && !cutNextBlend) audioManager.PlayCameraMove();
         if (activeCamera != null) activeCamera.SetActive(false);
         newCamera.SetActive(true);
         activeCamera = newCamera;

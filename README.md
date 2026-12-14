@@ -2,7 +2,7 @@
 
 An interactive digital twin of a factory built in Unity for WebGL. You can view the plant from outside, lift the roof to look inside, focus on individual zones, switch between CCTV cameras and open a live data dashboard.
 
-![Home view](Docs/home.png)
+![Home view](Images/home.png)
 
 ## Setup and build
 
@@ -45,12 +45,13 @@ The event is also always logged to the browser console. In the Editor, it is wri
 | **CCTV** | Cameras are grouped by area (Entrance, Assembly Floor, Warehouse, Loading Dock, Offices). Each one shows its model, resolution, firmware and install/update dates, plus a VIEW FEED button for the web page. Switching between cameras fades to black and cuts, like a real CCTV monitor, so the view never flies through walls. |
 | **Dashboard** | A full-screen overview with KPIs (units, people on site, temperature, cameras live), the hourly output trend, a zone occupancy table and camera health tiles. It refreshes every 2 seconds. |
 | **Live weather** | Temperature, humidity and conditions for the factory location come from the free Open-Meteo API (no key needed) and refresh every 15 minutes. |
+| **Sound** | A soft ambient background loop, hover and click sounds on every button, a whoosh on camera moves and a chime with a hint of static on the CCTV cut. Music and SFX run through an AudioMixer. |
 | **UI** | Frosted-glass panels, a collapsible side menu, hover/pressed/active button states, a live clock and the Inter font. |
 
-![Interior](Docs/interior.png)
-![Zone](Docs/zone.png)
-![CCTV](Docs/cctv.png)
-![Dashboard](Docs/dashboard.png)
+![Interior](Images/interior.png)
+![Zone](Images/zone.png)
+![CCTV](Images/cctv.png)
+![Dashboard](Images/dashboard.png)
 
 ## Implementation overview
 
@@ -82,6 +83,10 @@ WeatherService ─► OverviewUI          CctvUI "View feed" ─► WebBridge �
 - **Zone:** drag `Assets/Prefabs/Zone.prefab` into the scene, set its name and capacity, and adjust its camera with the pitch/yaw/distance fields. A button appears automatically. Optionally click **Create Zone Data**.
 - **CCTV camera:** drag in `Assets/Prefabs/CCTV Camera.prefab`, set its id, pick an **Area** and aim the camera. Click **Create Camera Data** to generate its details asset.
 - **Area:** pick **New area...** in any camera's Area dropdown, or *Create > Factory > Camera Area*. `sortOrder` controls the list order.
+
+## Audio credits
+
+All sounds in `Assets/Audio` are original. I synthesised them with a small Python script (NumPy/SciPy), so there are no third-party licences. They are imported as compressed Vorbis to keep the WebGL build small. Browsers block sound until the first click; Unity's WebGL player resumes audio automatically after it.
 
 `SCRIPTS_GUIDE.md` explains every script and function in detail.
 
