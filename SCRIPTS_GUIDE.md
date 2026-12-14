@@ -178,6 +178,14 @@ Two AudioSources: **music** loops `ambient_loop`, **sfx** plays short effects wi
 | `PlayClick()` / `PlayHover()` | Button sounds (called by `UISound`). |
 | `PlayCameraMove()` | Soft whoosh. `ViewManager.SwitchCamera` calls it for every smooth blend (not at start-up). |
 
+## MuteButton.cs (speaker button in the top bar)
+
+| Function | What it does |
+|---|---|
+| `Start()` | Reads the saved choice (`PlayerPrefs` key "muted") and applies it, so a muted app stays muted next time. |
+| `Toggle()` | The button's On Click. Flips between muted and unmuted and saves the choice. |
+| `Apply(muted)` | Sets `AudioListener.volume` (the master volume of the whole app, music and effects) to 0 or 1 and swaps the icon between `soundOn` and `soundOff`. |
+
 ## UISound.cs (next to every Button)
 
 Implements `IPointerEnterHandler` (mouse over → hover sound) and `IPointerClickHandler`

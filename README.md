@@ -49,7 +49,7 @@ The event is also always logged to the browser console. In the Editor, it is wri
 | **CCTV** | Cameras are grouped by area (Entrance, Assembly Floor, Warehouse, Loading Dock, Offices). Each one shows its model, resolution, firmware and install/update dates, plus a VIEW FEED button for the web page. Switching between cameras fades to black and cuts, like a real CCTV monitor, so the view never flies through walls. |
 | **Dashboard** | A full-screen overview with KPIs (units, people on site, temperature, cameras live), the hourly output trend, a zone occupancy table and camera health tiles. It refreshes every 2 seconds. |
 | **Live weather** | Temperature, humidity and conditions for the factory location come from the free Open-Meteo API (no key needed) and refresh every 15 minutes. |
-| **Sound** | A soft ambient background loop, hover and click sounds on every button, and a soft whoosh on smooth camera moves (the CCTV fade-cut is silent). Music and SFX run through an AudioMixer. |
+| **Sound** | A soft ambient background loop, hover and click sounds on every button, and a soft whoosh on smooth camera moves (the CCTV fade-cut is silent). Music and SFX run through an AudioMixer, and a speaker button in the top bar mutes everything (the choice is remembered). |
 | **UI** | Frosted-glass panels, a collapsible side menu, hover/pressed/active button states, a live clock and the Inter font. |
 
 ![Interior](Images/interior.png)
