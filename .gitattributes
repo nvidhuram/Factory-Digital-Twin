@@ -169,3 +169,6 @@ Packages/packages-lock.json linguist-generated
 
 # Exceptions for .asset files such as lightning pre-baking
 LightingData.asset     binary
+
+# WebGL build for GitHub Pages: Pages cannot serve LFS files, so keep them as normal files
+docs/** -filter -diff -merge binary

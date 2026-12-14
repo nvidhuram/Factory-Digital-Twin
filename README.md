@@ -2,6 +2,8 @@
 
 An interactive digital twin of a factory built in Unity for WebGL. You can view the plant from outside, lift the roof to look inside, focus on individual zones, switch between CCTV cameras and open a live data dashboard.
 
+**▶ Play in the browser:** https://nvidhuram.github.io/Factory-Digital-Twin/ (desktop Chrome, Edge or Firefox; the first load downloads about 30 MB)
+
 ![Home view](Images/home.png)
 
 ## Setup and build
@@ -19,6 +21,8 @@ An interactive digital twin of a factory built in Unity for WebGL. You can view 
 1. Go to *File > Build Profiles*, select **Web** and click **Switch Platform**.
 2. Make sure `Factory Twin` is the only scene ticked in the scene list.
 3. Click **Build**, or **Build And Run**. Serve the output folder from a web server, because WebGL builds don't run from `file://`.
+
+The hosted version in `docs/` is a release build with **Gzip** compression and **Decompression Fallback** on, because GitHub Pages can't send compression headers.
 
 **Listening for the CCTV feed event in the web page**
 
