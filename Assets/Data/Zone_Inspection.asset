@@ -14,3 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZoneData
   zoneName: Inspection
   capacity: 20
+  supervisor: M. Rossi
+  shift: 06:00 - 14:00
+  areaSquareMetres: 400
+  createdDate: 2026-12-14
+  lastSafetyInspection: 2026-12-14

@@ -13,3 +13,8 @@ MonoBehaviour:
   m_Name: Camera_CAM_01
   m_EditorClassIdentifier: Assembly-CSharp::CameraData
   cameraId: CAM_01
+  model: ThermalEye T5
+  resolution: 3840x2160
+  firmwareVersion: v4.1.3
+  installedDate: 2026-12-14
+  lastSoftwareUpdate: 2026-12-14

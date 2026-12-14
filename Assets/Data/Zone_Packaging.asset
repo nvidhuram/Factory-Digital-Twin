@@ -14,3 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZoneData
   zoneName: Packaging
   capacity: 30
+  supervisor: M. Rossi
+  shift: 06:00 - 14:00
+  areaSquareMetres: 500
+  createdDate: 2026-12-14
+  lastSafetyInspection: 2026-12-14

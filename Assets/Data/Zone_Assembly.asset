@@ -14,3 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ZoneData
   zoneName: Assembly
   capacity: 60
+  supervisor: S. Chen
+  shift: 22:00 - 06:00
+  areaSquareMetres: 850
+  createdDate: 2026-12-14
+  lastSafetyInspection: 2026-12-14

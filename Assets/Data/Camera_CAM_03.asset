@@ -13,3 +13,8 @@ MonoBehaviour:
   m_Name: Camera_CAM_03
   m_EditorClassIdentifier: Assembly-CSharp::CameraData
   cameraId: CAM_03
+  model: PTZ-360 X2
+  resolution: 3840x2160
+  firmwareVersion: v2.7.19
+  installedDate: 2026-12-14
+  lastSoftwareUpdate: 2026-12-14

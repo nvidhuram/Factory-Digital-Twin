@@ -8,6 +8,9 @@ public class CctvPoint : MonoBehaviour
     public CameraData data;
     public string cameraId = "CAM_01";
 
+    [Tooltip("Which part of the factory this camera watches. The camera list is grouped by area.")]
+    public CameraArea area;
+
     [Tooltip("Untick to hide this camera's button (e.g. under maintenance). The camera keeps working.")]
     public bool showInUI = true;
 
@@ -32,10 +35,12 @@ public class CctvPoint : MonoBehaviour
         if (Application.isPlaying) FactoryRegistry.NotifyChanged();
     }
 
-    // Called by this camera's button.
+    public string AreaName => area ? area.displayName : "Unassigned";
+
+    // Called by this camera's button: move our view to this camera.
+    // (The web stream opens from the VIEW FEED button in the CCTV panel.)
     public void OnIconClicked()
     {
-        FindAnyObjectByType<ViewManager>().ShowCctv(this);   // move our view to this camera
-        WebBridge.SendCameraFeedClick(CameraId);             // tell the web page to open the feed
+        FindAnyObjectByType<ViewManager>().ShowCctv(this);
     }
 }

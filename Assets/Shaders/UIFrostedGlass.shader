@@ -25,7 +25,7 @@ Shader "UI/FrostedGlass"
         Tags { "Queue"="Transparent" "RenderType"="Transparent" "IgnoreProjector"="True" "RenderPipeline"="UniversalPipeline" }
         Blend SrcAlpha OneMinusSrcAlpha
         ZWrite Off
-        ZTest [unity_GUIZTestMode]
+        ZTest Always   // UI glass is never hidden by 3D objects
         Cull Off
 
         Pass

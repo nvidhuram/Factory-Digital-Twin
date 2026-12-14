@@ -17,7 +17,7 @@ public static class WebBridge
         ON_CameraFeed_CLICK(cameraId);
 #else
         // In the Editor there is no web page, so just log it.
-        Debug.Log($"ON_CameraFeed_CLICK({cameraId}) - only sent in a WebGL build");
+        Debug.Log($"ON_CameraFeed_CLICK({cameraId}): the web page would open this camera's stream (sent only in a WebGL build)");
 #endif
     }
 }

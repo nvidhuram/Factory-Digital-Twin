@@ -3,6 +3,7 @@ mergeInto(LibraryManager.library, {
   // so UTF8ToString turns it back into normal text.
   ON_CameraFeed_CLICK: function (cameraIdPtr) {
     var cameraId = UTF8ToString(cameraIdPtr);
+    console.log("ON_CameraFeed_CLICK", cameraId);   // for now: just show it in the browser console
     // If the page defined window.ON_CameraFeed_CLICK, call it...
     if (typeof window.ON_CameraFeed_CLICK === "function") {
       window.ON_CameraFeed_CLICK(cameraId);
